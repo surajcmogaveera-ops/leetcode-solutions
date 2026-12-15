@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797359667476,
+  "updatedAt": 1797359967469,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1797359667054
+      "lastSeen": 1797359967045
     }
   },
   "problems": {
@@ -24,11 +24,12 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1797359667054
+      "at": 1797359967045
     }
   },
   "achievements": {
-    "first_blood": 1797356866558
+    "first_blood": 1797356866558,
+    "night_owl": 1797359668712
   },
   "sheets": {},
   "days": [
