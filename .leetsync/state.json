@@ -1,18 +1,42 @@
 {
   "v": 1,
-  "updatedAt": 1797356852989,
+  "updatedAt": 1797356967930,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1797356852552
+      "lastSeen": 1797356967056
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "26": {
+      "attempts": 1,
+      "bestMemory": "22.5 MB (Beats 43%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-15",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-15",
+      "folderName": "0026-Remove-Duplicates-from-Sorted-Array",
+      "language": "C++",
+      "number": 26,
+      "slug": "remove-duplicates-from-sorted-array",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Duplicates from Sorted Array",
+      "at": 1797356967056
+    }
+  },
+  "achievements": {
+    "first_blood": 1797356866558
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-15"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "947cbfc9-c66d-42a8-b83d-02040f9e49d4",
