@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797598114129,
+  "updatedAt": 1797598411779,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1797598111381
+      "lastSeen": 1797598411377
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1797598111381
+      "at": 1797598411377
     }
   },
   "achievements": {
