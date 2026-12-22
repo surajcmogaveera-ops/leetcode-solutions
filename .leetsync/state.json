@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797943785935,
+  "updatedAt": 1797944011809,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1797943785483
+      "lastSeen": 1797944011368
     }
   },
   "problems": {
@@ -24,7 +24,28 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1797943785483
+      "at": 1797944011368
+    },
+    "209": {
+      "attempts": 2,
+      "bestMemory": "41.8 MB (Beats 57%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-22",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-22",
+      "folderName": "0209-Minimum-Size-Subarray-Sum",
+      "language": "C++",
+      "number": 209,
+      "slug": "minimum-size-subarray-sum",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "title": "Minimum Size Subarray Sum",
+      "at": 1797944011368
     }
   },
   "achievements": {
@@ -34,11 +55,12 @@
   },
   "sheets": {},
   "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 1
+    "pushes": 2
   },
   "identity": {
     "installId": "947cbfc9-c66d-42a8-b83d-02040f9e49d4",
