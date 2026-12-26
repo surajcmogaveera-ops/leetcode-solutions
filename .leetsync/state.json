@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798266148482,
+  "updatedAt": 1798266448679,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798266147494
+      "lastSeen": 1798266447473
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798266147494
+      "at": 1798266447473
     },
     "209": {
       "attempts": 2,
@@ -45,7 +45,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798266147494
+      "at": 1798266447473
     }
   },
   "achievements": {
