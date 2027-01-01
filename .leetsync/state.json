@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798812147873,
+  "updatedAt": 1798812149248,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798812147475
+      "lastSeen": 1798812148428
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798812147475
+      "at": 1798812148428
     },
     "53": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798812147475
+      "at": 1798812148428
     },
     "169": {
       "attempts": 1,
@@ -67,7 +67,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798812147475
+      "at": 1798812148428
     },
     "209": {
       "attempts": 2,
@@ -88,7 +88,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798812147475
+      "at": 1798812148428
     }
   },
   "achievements": {
