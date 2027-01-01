@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798817847905,
+  "updatedAt": 1798818148024,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798817847500
+      "lastSeen": 1798818147491
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798817847500
+      "at": 1798818147491
     },
     "53": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798817847500
+      "at": 1798818147491
     },
     "152": {
       "attempts": 1,
@@ -63,7 +63,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798817847500
+      "at": 1798818147491
     },
     "169": {
       "attempts": 1,
@@ -86,7 +86,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798817847500
+      "at": 1798818147491
     },
     "209": {
       "attempts": 2,
@@ -107,7 +107,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798817847500
+      "at": 1798818147491
     },
     "229": {
       "attempts": 2,
@@ -129,7 +129,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element II",
-      "at": 1798817847500
+      "at": 1798818147491
     }
   },
   "achievements": {
