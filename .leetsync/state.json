@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798803147936,
+  "updatedAt": 1798803149455,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798803147533
+      "lastSeen": 1798803148401
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798803147533
+      "at": 1798803148401
     },
     "169": {
       "attempts": 1,
@@ -47,7 +47,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798803147533
+      "at": 1798803148401
     },
     "209": {
       "attempts": 2,
@@ -68,7 +68,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798803147533
+      "at": 1798803148401
     }
   },
   "achievements": {
