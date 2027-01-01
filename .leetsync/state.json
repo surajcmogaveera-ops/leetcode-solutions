@@ -1,12 +1,52 @@
 {
   "v": 1,
-  "updatedAt": 1798829039712,
+  "updatedAt": 1798829247862,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798829039309
+      "lastSeen": 1798829247462
     }
   },
   "problems": {
+    "15": {
+      "attempts": 1,
+      "bestMemory": "29.1 MB (Beats 39%)",
+      "bestRuntime": "50 ms (Beats 48%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0015-3Sum",
+      "language": "C++",
+      "number": 15,
+      "slug": "3sum",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "title": "3Sum",
+      "at": 1798829247462
+    },
+    "18": {
+      "attempts": 1,
+      "bestMemory": "17.4 MB (Beats 28%)",
+      "bestRuntime": "21 ms (Beats 67%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0018-4Sum",
+      "language": "C++",
+      "number": 18,
+      "slug": "4sum",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "title": "4Sum",
+      "at": 1798829247462
+    },
     "26": {
       "attempts": 1,
       "bestMemory": "22.5 MB (Beats 43%)",
@@ -24,7 +64,26 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798829039309
+      "at": 1798829247462
+    },
+    "31": {
+      "attempts": 1,
+      "bestMemory": "15.8 MB (Beats 10%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0031-Next-Permutation",
+      "language": "C++",
+      "number": 31,
+      "slug": "next-permutation",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Next Permutation",
+      "at": 1798829247462
     },
     "53": {
       "attempts": 1,
@@ -44,7 +103,29 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798829039309
+      "at": 1798829247462
+    },
+    "75": {
+      "attempts": 1,
+      "bestMemory": "11.7 MB (Beats 40%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0075-Sort-Colors",
+      "language": "C++",
+      "number": 75,
+      "slug": "sort-colors",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "title": "Sort Colors",
+      "at": 1798829247462
     },
     "152": {
       "attempts": 1,
@@ -63,7 +144,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798829039309
+      "at": 1798829247462
     },
     "169": {
       "attempts": 1,
@@ -86,7 +167,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798829039309
+      "at": 1798829247462
     },
     "209": {
       "attempts": 2,
@@ -107,7 +188,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798829039309
+      "at": 1798829247462
     },
     "229": {
       "attempts": 2,
@@ -129,10 +210,12 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element II",
-      "at": 1798829039309
+      "at": 1798829247462
     }
   },
   "achievements": {
+    "bookworm": 1798829051548,
+    "deca": 1798829097706,
     "early_bird": 1797470126984,
     "first_blood": 1797356866558,
     "night_owl": 1797359668712
@@ -145,7 +228,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 6
+    "pushes": 10
   },
   "identity": {
     "installId": "947cbfc9-c66d-42a8-b83d-02040f9e49d4",
