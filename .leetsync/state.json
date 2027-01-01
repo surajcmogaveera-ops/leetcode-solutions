@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798806940162,
+  "updatedAt": 1798807047867,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798806939751
+      "lastSeen": 1798807047464
     }
   },
   "problems": {
@@ -24,7 +24,27 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798806939751
+      "at": 1798807047464
+    },
+    "53": {
+      "attempts": 1,
+      "bestMemory": "71.7 MB (Beats 21%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0053-Maximum-Subarray",
+      "language": "C++",
+      "number": 53,
+      "slug": "maximum-subarray",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "title": "Maximum Subarray",
+      "at": 1798807047464
     },
     "169": {
       "attempts": 1,
@@ -47,7 +67,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798806939751
+      "at": 1798807047464
     },
     "209": {
       "attempts": 2,
@@ -68,7 +88,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798806939751
+      "at": 1798807047464
     }
   },
   "achievements": {
@@ -84,7 +104,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 3
+    "pushes": 4
   },
   "identity": {
     "installId": "947cbfc9-c66d-42a8-b83d-02040f9e49d4",
