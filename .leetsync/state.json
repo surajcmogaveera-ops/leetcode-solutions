@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798881451249,
+  "updatedAt": 1798881457891,
   "devices": {
     "86705f1f-dec5-4745-b3c5-b10ea2cb0ba0": {
-      "lastSeen": 1798881447462
+      "lastSeen": 1798881448396
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sorting"
       ],
       "title": "3Sum",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "18": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "Sorting"
       ],
       "title": "4Sum",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "26": {
       "attempts": 1,
@@ -64,7 +64,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "31": {
       "attempts": 1,
@@ -83,7 +83,7 @@
         "Two Pointers"
       ],
       "title": "Next Permutation",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "53": {
       "attempts": 1,
@@ -103,7 +103,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "75": {
       "attempts": 1,
@@ -125,7 +125,7 @@
         "Bubble Sort"
       ],
       "title": "Sort Colors",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "152": {
       "attempts": 1,
@@ -144,7 +144,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "169": {
       "attempts": 1,
@@ -167,7 +167,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "209": {
       "attempts": 2,
@@ -188,7 +188,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1798881447462
+      "at": 1798881448396
     },
     "229": {
       "attempts": 2,
@@ -210,7 +210,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element II",
-      "at": 1798881447462
+      "at": 1798881448396
     }
   },
   "achievements": {
